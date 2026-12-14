@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Rivera - Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <div id="home">
+        <!-- Styled Name & Contact Info (Task 1) -->
+        <div class="profile_name">
+          Alex Rivera
+          <div class="contact_info">
+            <img
+              src="https://img.icons8.com/ios-filled/50/ffffff/mail.png"
+              alt="Email icon"
+            />
+            alex.rivera@example.com
+          </div>
+          <div class="contact_info">
+            <img
+              src="https://img.icons8.com/ios-filled/50/ffffff/phone.png"
+              alt="Phone icon"
+            />
+            +1 (206) 555-0123
+          </div>
+        </div>
+
+        <!-- Menu items (Task 2) -->
+        <div class="topdiv">
+          <a class="topmenu" href="#about-me">About</a>
+          <a class="topmenu" href="#skills">Skills</a>
+          <a class="topmenu" href="#projects">Projects</a>
+          <a class="topmenu" href="#recommendations">Recommendations</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- About Me Section (Task 3) -->
+    <section id="about-me" class="container">
+      <div class="profile_image_container">
+        <img
+          src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=300&h=300&q=80"
+          class="profile_image"
+          alt="Alex Rivera Profile Portrait"
+        />
+      </div>
+
+      <div class="about_text">
+        <h1>Hi, I'm Alex Rivera!</h1>
+        <p>
+          I am a passionate Full-Stack Developer with 3 years of professional experience in designing, building, and deploying responsive web applications. I focus on creating clean, intuitive user interfaces paired with robust backend services.
+        </p>
+        <p>
+          Highly skilled in modern HTML5, CSS3, JavaScript, and cloud technologies. I enjoy collaborating with teams, optimizing website performance, and translating complex user problems into elegant, minimalist digital solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section (Task 4) -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="all_skills">
+        <div class="skill">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+            alt="HTML5 Logo"
+          />
+          <h6>HTML</h6>
+          <p>3 years experience</p>
+        </div>
+
+        <div class="skill">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+            alt="CSS3 Logo"
+          />
+          <h6>CSS</h6>
+          <p>3 years experience</p>
+        </div>
+
+        <div class="skill">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+            alt="JavaScript Logo"
+          />
+          <h6>JavaScript</h6>
+          <p>3 years experience</p>
+        </div>
+
+        <div class="skill">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+            alt="React Logo"
+          />
+          <h6>React</h6>
+          <p>2 years experience</p>
+        </div>
+
+        <div class="skill">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+            alt="Node.js Logo"
+          />
+          <h6>Node.js</h6>
+          <p>2 years experience</p>
+        </div>
+
+        <div class="skill">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+            alt="Git Logo"
+          />
+          <h6>Git</h6>
+          <p>3 years experience</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Task 5) -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="all_projects">
+        <div class="project-card">
+          <h3>Zenith Task Analytics</h3>
+          <p>
+            A responsive workflow visualization dashboard built with custom HTML5 drag-and-drop APIs. Features visual task boards, sprint progress charts, productivity analytics, and local storage state persistence.
+          </p>
+          <div class="tech_tags">
+            <span>HTML5</span>
+            <span>CSS Grid</span>
+            <span>Vanilla JS</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Aura Ambient Mix</h3>
+          <p>
+            A minimalist web application designed to help developers focus. Allows users to blend high-fidelity ambient tracks (such as rain, waves, and coffee shop noise) with precise volume mixing controls.
+          </p>
+          <div class="tech_tags">
+            <span>HTML5 Audio</span>
+            <span>CSS3 Flexbox</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Lexicon Search Engine</h3>
+          <p>
+            An online dictionary application integrated with a RESTful dictionary API. Provides real-time search auto-suggestions, phonetic transcriptions, definitions, synonyms, and click-to-play audio pronunciations.
+          </p>
+          <div class="tech_tags">
+            <span>REST API</span>
+            <span>JSON</span>
+            <span>CSS Animations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations Section (Tasks 6 & 7) -->
+    <section id="recommendations">
+      <h2>Recommendations</h2>
+      <div class="all_recommendations" id="all_recommendations">
+        <!-- 3 Custom Recommendations (Task 6) -->
+        <div class="recommendation">
+          <p>
+            "Alex is an exceptionally talented developer. Their ability to translate complex user journeys into clean, modular front-end code significantly boosted our product's performance and accessibility."
+          </p>
+          <cite>— Sarah Chen, Senior Product Manager</cite>
+        </div>
+
+        <div class="recommendation">
+          <p>
+            "Working with Alex was a pleasure. They have a rare combination of technical depth and design sensibility. The responsive layouts and micro-interactions they created for our app received rave reviews from clients."
+          </p>
+          <cite>— Marcus Thorne, Lead Designer</cite>
+        </div>
+
+        <div class="recommendation">
+          <p>
+            "Alex delivered our REST API integration project ahead of schedule. The code was clean, exceptionally well-documented, fully unit-tested, and ran flawlessly on our cloud instances. Highly recommended!"
+          </p>
+          <cite>— Elena Rostova, Tech Lead</cite>
+        </div>
+      </div>
+
+      <!-- Submit a Recommendation Form (Task 7) -->
+      <div class="recommendation_form">
+        <h3>Leave a Recommendation</h3>
+        <input
+          type="text"
+          id="new_recommendation_name"
+          placeholder="Your Name (Optional)"
+        />
+        <textarea
+          id="new_recommendation"
+          rows="4"
+          placeholder="Write your recommendation message here..."
+          required
+        ></textarea>
+        <button id="recommend_btn" onclick="addRecommendation()">
+          Submit
+        </button>
+      </div>
+    </section>
+
+    <!-- Floating Home Icon (Task 8) -->
+    <div class="icon_anchor">
+      <a href="#home" title="Scroll to Top">
+        <img
+          src="https://img.icons8.com/ios-filled/50/ffffff/home.png"
+          alt="Home Icon"
+        />
+      </a>
+    </div>
+
+    <!-- Confirmation Popup Modal (Task 9) -->
+    <div class="popup_overlay" id="popup">
+      <div class="popup_content">
+        <img
+          src="https://img.icons8.com/ios-filled/100/000000/ok--v1.png"
+          alt="Checkmark Icon"
+        />
+        <h3>Thank You!</h3>
+        <p>Your recommendation has been submitted successfully.</p>
+        <button onclick="showPopup(false)">Ok</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

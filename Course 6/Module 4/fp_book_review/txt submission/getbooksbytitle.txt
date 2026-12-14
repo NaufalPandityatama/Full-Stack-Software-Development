@@ -1,0 +1,8 @@
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review> curl.exe "http://localhost:5000/title/Things%20Fall%20Apart"
+[
+    {
+        "author": "Chinua Achebe",
+        "title": "Things Fall Apart",
+        "reviews": {}
+    }
+]

@@ -1,0 +1,2 @@
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review> curl.exe -X POST "http://localhost:5000/register" -H "Content-Type: application/json" -d '{\"username\":\"user1\",\"password\":\"pass123\"}'
+{"message":"User successfully registered. Now you can login"}

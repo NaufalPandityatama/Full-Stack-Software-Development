@@ -1,0 +1,5 @@
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review> Invoke-RestMethod -Uri "http://localhost:5000/customer/login" -Method Post -ContentType "application/json" -Body '{"username":"user1","password":"pass123"}'
+
+message          token
+-------          -----
+Login successful eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InVzZXIxIiwiaWF0IjoxNzg4NT...

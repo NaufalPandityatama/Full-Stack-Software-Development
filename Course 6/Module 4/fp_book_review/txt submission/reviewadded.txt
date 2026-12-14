@@ -1,0 +1,5 @@
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review> Invoke-RestMethod -Uri "http://localhost:5000/customer/auth/review/1?review=Amazing%20read!" -Method Put -Headers @{ "Authorization" = $login.token }
+
+message                                               reviews
+-------                                               -------
+Review for ISBN 1 successfully added/updated by user1 @{user1=Amazing read!}

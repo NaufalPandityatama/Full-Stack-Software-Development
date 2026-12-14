@@ -1,0 +1,8 @@
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review> curl.exe "http://localhost:5000/author/Hans%20Christian%20Andersen"
+[
+    {
+        "author": "Hans Christian Andersen",
+        "title": "Fairy tales",
+        "reviews": {}
+    }
+]

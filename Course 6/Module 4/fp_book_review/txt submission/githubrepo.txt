@@ -1,0 +1,7 @@
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review> git clone https://github.com/ibm-developer-skills-network/expressBookReviews.git
+Cloning into 'expressBookReviews'...
+remote: Enumerating objects: 1210, done.
+remote: Total 1210 (delta 0), reused 0 (delta 0), pack-reused 1210 (from 1)
+Receiving objects: 100% (1210/1210), 1.17 MiB | 3.15 MiB/s, done.
+Resolving deltas: 100% (147/147), done.
+PS C:\Users\Asus\Documents\(A) C - IBM Full Stack Software\Course 6\Module 4\fp_book_review>
